@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 counter = 0
 inner_counter = 0
 
