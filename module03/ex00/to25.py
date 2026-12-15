@@ -7,8 +7,4 @@ if num < 25:
         num+=1
         
 else:
-<<<<<<< HEAD
-    print("WError")
-=======
     print("Error")
->>>>>>> 2bd41b4 (fix error)
