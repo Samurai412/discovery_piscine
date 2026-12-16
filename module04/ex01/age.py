@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 age = int(input("Enter your age: "))
 future = [10, 20, 30]
 

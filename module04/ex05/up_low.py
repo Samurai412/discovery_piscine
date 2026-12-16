@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 text = input("What's the text? ")
 new=""
 for i in text:

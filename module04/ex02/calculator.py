@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 fnum = int(input("Enter the first number"))
 snum = int(input("Enter the second number"))
 
