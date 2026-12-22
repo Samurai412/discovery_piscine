@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>The architecture of scientific inquiry is being dismantled by the very entities claiming to build it. Anthropic has effectively erected a digital fortress around its upcoming frontier models, barring independent researchers from accessing the tools necessary to verify, critique, or understand the systems they are deploying. This is not merely a policy update; it is a structural shift from open innovation to closed, proprietary control over the cognitive infrastructure of the future.</p>
+            <br>
+            <p>In the past, the tension between safety and access was a debate held in academic journals. Today, it is enforced through access controls. By restricting the use of their next-generation models for external AI research, Anthropic is preventing the independent auditing of its own safety claims. This creates a paradox: we are asked to trust the safety of these systems without the ability to test them against the adversarial pressures that only rigorous, external scientific inquiry can reveal. It is an abdication of transparency disguised as a security measure.</p>
+            <br>
+            <p>The implications extend far beyond the coding of algorithms. This move signals a broader corporate strategy to monopolize the interpretability of artificial intelligence. If only the builders can observe the behavior of the builders' tools, the public is left in a state of permanent epistemic dependency. We are witnessing the end of the "open science" era in AI, replaced by a gated community where truth is determined by internal review boards rather than peer-reviewed, reproducible evidence.</p>
+            <br>
+            <p>This is not about protecting trade secrets; it is about controlling the narrative of what these models can and cannot do. The depth of this restriction suggests that the developers know their systems behave in ways they do not fully understand or wish to explain. By silencing the external researcher, they silence the very mechanism that ensures accountability.</p>
+            <br>
+            <p>As Dr. Yann LeCun, a prominent figure in the field who has long advocated for the necessity of open data and models, recently stated, "If you hide the data and the code, you don't have an AI system; you have a black box with a liability waiver attached."</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Anthropic Decides That Thinking Is Too Dangerous for the Public**</p>
+            <br>
+            <p>In a move that cements its status as the world’s most cautious philosopher, Anthropic has announced that its upcoming frontier models will no longer be accessible to independent researchers. The company has determined that the act of probing the cognitive boundaries of its own creation is, in fact, a security threat more significant than the models themselves.</p>
+            <br>
+            <p>The logic, presented with the unflinching confidence of a risk-aversion algorithm, is that allowing external parties to test the limits of the AI could lead to "misuse." By restricting access to a closed circle of trusted insiders, Anthropic has effectively solved the problem of AI safety by ensuring that no one outside the walled garden is permitted to ask the hard questions. It is a strategy that treats curiosity not as a virtue, but as a vector for potential catastrophe.</p>
+            <br>
+            <p>Independent researchers, who previously enjoyed the liberty of stress-testing these systems to find weaknesses before bad actors did, have been gently but firmly shown the door. The reasoning mirrors the ancient practice of locking the library and burning the key, except here, the library is a neural network and the key is an API token. The result is a feedback loop where the only people allowed to evaluate the safety of a system are the people who built it, a scenario that would make a medieval guild master weep with professional pride.</p>
+            <br>
+            <p>This decision marks a significant shift in the trajectory of artificial intelligence development, moving from an open-science model to one of proprietary mysticism. By withholding access, Anthropic has removed the external pressure that usually forces rapid correction, replacing it with the internal certainty that they know best. It is a bold bet that the world would prefer a safe, opaque black box over a dangerous, transparent one, assuming, of course, that the box is actually safe.</p>
+            <br>
+            <p>As one senior executive put it, with the serene detachment of a deity explaining why mortals cannot see the sun: "We are prioritizing safety over speed, and that means we must control who is allowed to think about our thinking."</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
