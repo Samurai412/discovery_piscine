@@ -1,0 +1,1 @@
+`USER_PROMPT_TEMPLATE` uses a `{candidate_profile}` placeholder instead of hardcoding one specific input like `USER_PROMPT` did in `article.py`. That way the script can swap in each candidate from `candidates.txt` automatically and run them all through the exact same prompt and format.

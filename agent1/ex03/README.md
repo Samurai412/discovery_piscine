@@ -1,0 +1,5 @@
+## Format Robustness
+
+- **Which candidate broke the format:** Candidate 3 is the tricky one because almost every field is marked `unknown` and there is no real info in it. Without a fallback rule the AI can drop labels, try to guess missing stuff, or just reply with a random apology instead of a card.
+- **How I handled the incomplete profile:** I added explicit rules in `SYSTEM_PROMPT_LABELED` telling it to keep all the labels in the same order no matter what, write `Not provided` for anything missing or `unknown` (`- Not provided` under `SKILLS:`), and keep `VERDICT:` as one sentence saying the candidate can't be evaluated yet.
+- **How I adapted the system prompt for the prose version:** I left the user prompt alone and only changed `SYSTEM_PROMPT_PROSE` to ask for one short paragraph of plain sentences covering the same info (name, role, up to 3 skills, and a one-sentence verdict). I also banned field labels, bullet points, line breaks, and markdown, and added the same kind of fallback for incomplete profiles.
