@@ -1,0 +1,4 @@
+## Publish It
+
+- **Hardest job to adapt:** Position 2 (Brand Designer) was the hardest to fit into my combined style because creative design roles normally lean playful and inspirational, while Abdallah's tone is serious and demanding. The AI handled it by reframing design as strategy ("a leader who defines the system, not a technician who merely executes briefs"), which actually worked surprisingly well with the voice.
+- **What I changed for the language version:** I kept USER_PROMPT_TEMPLATE and STYLE_REFERENCE the same, created SYSTEM_PROMPT_AR by adding one line asking for the entire job posting in Modern Standard Arabic (including translated labels) with the same structure, facts, and commanding first-principles voice, and updated posting.py to loop over all 3 briefs twice and render an Arabic section with dir="rtl" in index.html.
